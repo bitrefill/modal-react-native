@@ -1,4 +1,3 @@
-/// <reference types="react" />
 import { StyleProp, TextStyle, TextProps } from 'react-native';
 interface Props extends TextProps {
     children: React.ReactNode;

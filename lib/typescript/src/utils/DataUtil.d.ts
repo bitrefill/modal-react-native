@@ -4,7 +4,7 @@ export declare const DataUtil: {
     getRecentWallet(): Listing | undefined;
     getInitialWallets(): Listing[];
     getAllWallets({ search }: {
-        search?: string | undefined;
+        search?: string;
     }): Listing[];
 };
 //# sourceMappingURL=DataUtil.d.ts.map

@@ -1,4 +1,3 @@
-/// <reference types="react" />
 import type { ConfigCtrlState, ThemeCtrlState } from '../types/controllerTypes';
 import type { IProviderMetadata, ISessionParams } from '../types/coreTypes';
 export type Props = Omit<ConfigCtrlState, 'recentWallet'> & ThemeCtrlState & {

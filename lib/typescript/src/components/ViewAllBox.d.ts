@@ -1,4 +1,3 @@
-/// <reference types="react" />
 import { StyleProp, ViewStyle } from 'react-native';
 import type { Listing } from '../types/controllerTypes';
 interface Props {

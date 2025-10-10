@@ -1,4 +1,3 @@
-/// <reference types="react" />
 import { ImageStyle, StyleProp } from 'react-native';
 interface Props {
     size: 'xs' | 'sm' | 'md' | 'lg';

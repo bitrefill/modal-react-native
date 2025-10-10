@@ -1,4 +1,3 @@
-/// <reference types="react" />
 import { ImageProps as NativeProps } from 'react-native';
 export type ImageProps = Omit<NativeProps, 'source'> & {
     source: string;

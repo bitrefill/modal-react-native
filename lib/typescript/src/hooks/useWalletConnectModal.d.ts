@@ -1,6 +1,6 @@
 export declare function useWalletConnectModal(): {
     isOpen: boolean;
-    open: (options?: import("../controllers/ModalCtrl").OpenOptions | undefined) => Promise<void>;
+    open: (options?: import("../controllers/ModalCtrl").OpenOptions) => Promise<void>;
     close: () => void;
     provider: import("@walletconnect/universal-provider").IUniversalProvider | undefined;
     isConnected: boolean;
