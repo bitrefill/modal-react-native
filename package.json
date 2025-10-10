@@ -26,13 +26,16 @@
     "!**/.*"
   ],
   "scripts": {
-    "test": "yarn jest --clearCache && yarn jest",
+    "test": "jest --clearCache && jest",
     "typecheck": "tsc --noEmit",
     "lint": "eslint \"**/*.{js,ts,tsx}\"",
     "prepack": "bob build",
     "release": "release-it",
-    "example": "yarn --cwd example",
-    "bootstrap": "yarn example && yarn install"
+    "example": "npm install --prefix example",
+    "example:start": "npm run start --prefix example",
+    "example:android": "npm run android --prefix example",
+    "example:ios": "npm run ios --prefix example",
+    "bootstrap": "npm run example && npm install"
   },
   "keywords": [
     "web3",
@@ -101,7 +104,6 @@
   "engines": {
     "node": ">= 16.0.0"
   },
-  "packageManager": "^yarn@1.22.15",
   "jest": {
     "preset": "react-native",
     "modulePathIgnorePatterns": [
