@@ -29,7 +29,7 @@
     "test": "jest --clearCache && jest",
     "typecheck": "tsc --noEmit",
     "lint": "eslint \"**/*.{js,ts,tsx}\"",
-    "prepack": "bob build",
+    "build": "bob build",
     "release": "release-it",
     "example": "npm install --prefix example",
     "example:start": "npm run start --prefix example",
